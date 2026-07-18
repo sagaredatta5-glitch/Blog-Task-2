@@ -1,0 +1,22 @@
+
+<div class="col-md-6 offset-3 mt-5" *ngIf="blogobj">
+    <div class="card-header">
+        {{blogobj.userName}}
+    </div>
+    <div class="card-body">
+       <img src="{{blogobj.image}}">
+        {{blogobj.content}}
+    </div>
+    <div class="card-footer d-flex justify-content-between">
+      <button
+      [routerLink]="['edit']"
+       mat-mini-fab color="primary" >
+          <mat-icon>edit</mat-icon>
+        </button>
+        <button
+        (click)="onremove()"
+         mat-mini-fab color="warn" >
+          <mat-icon>delete</mat-icon>
+        </button>
+    </div>
+</div>

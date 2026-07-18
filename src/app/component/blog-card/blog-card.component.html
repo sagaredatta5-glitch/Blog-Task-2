@@ -1,0 +1,16 @@
+
+
+<div class="card mt-3">
+    <div class="card-header">
+        {{blogobj.userName}}
+    </div>
+    <div class="card-body">
+       <img src="{{blogobj.image}}">
+        <p class="mt-2">{{blogobj.content}}</p>
+    </div>
+    <div class="card-footer">
+      <button
+      [routerLink]="blogobj.userId"
+       mat-raised-button color="primary" class="w-100">Read More...</button>
+    </div>
+</div>

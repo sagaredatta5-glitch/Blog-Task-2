@@ -1,0 +1,52 @@
+
+
+<div class="col-md-6 offset-3 mt-5">
+    <div class="card">
+        <div class="card-body">
+            <form [formGroup]="blogform" (ngSubmit)="onsubmit()">
+                <div class="form-group">
+                    <label for="userName">UserName</label>
+                    <input 
+                    formControlName="userName"
+                    class="form-control"
+                    type="text">
+                </div>
+                <div class="form-group">
+                    <label for="image">Image Url</label>
+                    <input 
+                    formControlName="image"
+                    class="form-control"
+                    type="text">
+                </div>
+                <div class="form-group">
+                    <label for="content">Content</label>
+                    <input 
+                    formControlName="content"
+                    class="form-control"
+                    type="text">
+                </div>
+                <div class="form-group">
+                    <label for="userId">UserId</label>
+                    <select
+                    formControlName="userId"
+                    class="form-control"
+                    >
+                <option value="1">1</option>
+                <option value="2">2</option>    
+                <option value="3">3</option>    
+                </select>
+                </div>
+
+            <button
+            *ngIf="!isineditmode"
+             mat-raised-button color="primary" class="w-100">Add Blog</button>
+            <button
+            type="button"
+            (click)="onupdateblog()"
+            *ngIf="isineditmode"
+             mat-raised-button color="warn" class="w-100">Update Blog</button>
+
+            </form>
+        </div>
+    </div>
+</div>
