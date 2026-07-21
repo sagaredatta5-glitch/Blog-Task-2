@@ -1,3 +1,4 @@
 export const environment = {
-  production: true
+  production: true,
+    blog_url:`https://blog2-e737f-default-rtdb.firebaseio.com`
 };
